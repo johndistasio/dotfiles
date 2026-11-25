@@ -1,16 +1,25 @@
 #font-family = Hack
-#font-family = "Inconsolata"
+
+font-family = "Inconsolata"
+
 #font-family = "ProggyVectorDotted"
+
 #font-family = "DinaRemasterII"
+
 # NF == has nerd font symbols embedded
 # Mono == no ligatures
 #font-family = "Cascadia Mono NF"
-#font-family = "Fantasque Sans Mono"
+
 #font-family = "Space Mono"
+
 #font-family = "Ubuntu Mono"
+
 #font-family = "IBM Plex Mono"
 
-font-family = "IoskeleyMonoNL Nerd Font Mono"
+#font-family = "IoskeleyMonoNL Nerd Font Mono"
+
+#font-family = "Fantasque Sans Mono"
+
 font-size = 14
 
 keybind = shift+enter=text:\x1b\r
